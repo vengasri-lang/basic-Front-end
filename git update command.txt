@@ -1,0 +1,7 @@
+update command
+git add .
+git commit -m "first commit"
+git branch -M main
+git push -u origin main
+
+https://www.youtube.com/watch?v=MLOBVhEuXHs&list=PLoAZ4MwyKDTg0Av9dr7iLeNgKwmWodu9L&index=2
